@@ -1,4 +1,3 @@
-
 FishTrack is a blockchain-based smart fishery monitoring system that ensures sustainable fishing practices through transparent catch tracking, quota management, and automated compliance enforcement. The platform provides real-time monitoring of fishing activities while promoting ocean conservation and responsible fishing practices.
 
 ## 🐟 Project Overview
